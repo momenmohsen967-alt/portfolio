@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moamen Mohsen | Backend Developer</title>
+    <meta name="description" content="Portfolio of Moamen Mohsen, a Backend Developer specializing in Python and Django.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Moamen.dev</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-subtitle">Hello, I'm</p>
+                <h1 class="hero-title">Moamen Mohsen</h1>
+                <h2 class="hero-role">Backend Developer (Python & Django)</h2>
+                <p class="hero-description">
+                    Building scalable web applications and robust APIs. Passionate about clean code and efficient database design.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am a backend developer specializing in <strong>Python</strong> and <strong>Django</strong>. I have a solid foundation in backend development and APIs, with basic knowledge of frontend technologies.
+                    </p>
+                    <p>
+                        I am currently a student at the <strong>Higher Institute of Ras El Bar for Qualitative Studies</strong>, studying Business Administration and Management Information Systems. I am passionate about building scalable web applications and continuously improving my technical skills.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-brands fa-python skill-icon"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-server skill-icon"></i> <!-- Django specific icon workaround or generic server -->
+                    <h3>Django</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-code skill-icon"></i>
+                    <h3>Django REST Framework</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-database skill-icon"></i>
+                    <h3>MySQL</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-linux skill-icon"></i>
+                    <h3>Ubuntu Linux</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-c skill-icon"></i>
+                    <h3>C++</h3>
+                </div>
+                 <div class="skill-card">
+                    <i class="fa-solid fa-sitemap skill-icon"></i>
+                    <h3>Data Structures</h3>
+                </div>
+                 <div class="skill-card">
+                    <i class="fa-solid fa-cubes skill-icon"></i>
+                    <h3>OOP</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5 skill-icon"></i>
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-css3-alt skill-icon"></i>
+                    <h3>CSS</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid" id="projects-container">
+                <!-- Projects will be populated here, or static ones added -->
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Portfolio Website</h3>
+                        <p>This personal portfolio website built with semantic HTML, modern CSS, and vanilla JavaScript to showcase my skills and projects.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm"><i class="fa-brands fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Placeholder for fetched projects or manual entry -->
+                 <div class="project-card">
+                    <div class="project-content">
+                        <h3>Task Management API</h3>
+                        <p>A robust REST API for managing tasks and projects, featuring user authentication, permissions, and database relationships using Django REST Framework.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>Django</span><span>DRF</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/momenmohsen967-alt" target="_blank" class="btn-sm"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="https://github.com/momenmohsen967-alt" target="_blank" class="btn btn-outline">View More on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>I'm currently looking for new opportunities as a Backend Developer. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                <div class="contact-links">
+                    <a href="mailto:momenmohsen967@gmail.com" class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>momenmohsen967@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/moamen-mohsen-abdelmohsen-6b0668385/" target="_blank" class="contact-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/momenmohsen967-alt" target="_blank" class="contact-item">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Moamen Mohsen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
